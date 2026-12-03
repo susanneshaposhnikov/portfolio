@@ -860,7 +860,7 @@ body.about-page .about-editorial-v45 .about-prose-v45 {max-width:68ch;}
 
 /* About V47 — concise introduction, compact expertise and readable prose. */
 body.about-page .about-v45 .about-intro-personal-v47 {margin-top:16px;}
-body.about-page .about-v45 .about-lead-v45 {font-size:clamp(18px,1.4vw,20px);line-height:1.55;}
+body.about-page .about-v45 .about-lead-v45 {font-size:18px;line-height:1.55;}
 body.about-page .about-facts-v46 dt {color:#352D40!important;}
 body.about-page .about-v45 .about-skills {margin-top:clamp(40px,5vw,64px);}
 body.about-page .about-professional-v45 {margin-top:48px;}
@@ -878,3 +878,28 @@ body.about-page .about-facts-v46 .about-fact {grid-template-columns: minmax(124p
 body.about-page .about-facts-v46 dt {padding-top:2px;}
 body.about-page .about-facts-v46 svg {max-width:20px;max-height:20px;flex-shrink:0;}
 @media (max-width:360px) {body.about-page .about-facts-v46 .about-fact {grid-template-columns:minmax(108px, 40%) minmax(0,1fr);gap:8px;}}
+
+/* V53 — a little more space between fact labels and values. */
+body.about-page .about-facts-v46 .about-fact {column-gap:20px;}
+@media (max-width:700px) {body.about-page .about-facts-v46 .about-fact {column-gap:16px;}}
+@media (max-width:360px) {body.about-page .about-facts-v46 .about-fact {column-gap:12px;}}
+
+/* V56 — align the original portrait with H1; on mobile keep the image before the facts. */
+body.about-page .about-v45 .about-intro-v45 {
+  grid-template-areas: "kicker ." "intro portrait" "facts portrait";
+  grid-template-rows: auto auto 1fr;
+  row-gap: 0;
+  align-items: start;
+}
+body.about-page .about-v45 .about-intro-v45 > .about-kicker-v45 {grid-area: kicker;}
+body.about-page .about-v45 .about-intro-copy-v45 {grid-area: intro;}
+body.about-page .about-v45 .about-intro-v45 > .about-portrait-v45 {grid-area: portrait;align-self:start;}
+body.about-page .about-v45 .about-intro-v45 > .about-facts-v46 {grid-area: facts;align-self:start;}
+@media (max-width:700px) {
+  body.about-page .about-v45 .about-intro-v45 {
+    grid-template-areas: "kicker" "intro" "portrait" "facts";
+    grid-template-rows: auto;
+  }
+  body.about-page .about-v45 .about-intro-v45 > .about-portrait-v45 {margin-top:32px;}
+  body.about-page .about-v45 .about-intro-v45 > .about-facts-v46 {margin-top:24px;}
+}
