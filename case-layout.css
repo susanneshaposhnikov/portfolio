@@ -825,3 +825,10 @@ body.case-page main > .project-example-mockup img {width:min(100%,760px);max-hei
  body.case-page .sv-outcome .project-outcome-gallery {grid-template-columns:minmax(0,1fr);gap:32px;}
  body.case-page .sv-outcome .project-outcome-gallery img:nth-child(2) {max-width:340px!important;justify-self:center;}
 }
+
+/* V45 — content icon headings without decorative underlines. */
+body.case-page .sv-needs .sv-insight .sv-insight-head {
+  border-bottom:0!important;padding-bottom:0!important;margin-bottom:12px!important;
+}
+body.case-page .sv-needs .sv-insight .sv-rule {display:none!important;}
+body.case-page .sv-needs .sv-insight .sv-insight-head + :is(p,.sv-problem-statement) {margin-top:0!important;}
