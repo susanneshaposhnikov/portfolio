@@ -1,0 +1,162 @@
+
+:root {
+  --ui-link:#8056AA;
+  --ui-link-hover:#8056AA;
+  --ui-ink:#352D40;
+  --ui-white:#FFFFFF;
+  --ui-focus:#352D40;
+  --ui-circle-bg:var(--painted-panel-bg);
+  --ui-circle-border:var(--painted-panel-border);
+  --ui-circle-border-hover:#352D40;
+  --ui-circle-invert-bg:#FFFFFF;
+  --ui-circle-invert-ink:#352D40;
+}
+
+
+.site-header .navlinks a,
+.home .site-header .navlinks a,
+body:not(.home) .site-header .navlinks a {
+  color:#352D40!important;
+  opacity:1!important;
+  text-shadow:none!important;
+  text-decoration:none!important;
+  transition:text-decoration-thickness .16s ease, text-underline-offset .16s ease!important;
+}
+.site-header .navlinks a[aria-current="page"],
+.home .site-header .navlinks a[aria-current="page"],
+body:not(.home) .site-header .navlinks a[aria-current="page"] {
+  color:#352D40!important;
+  text-decoration:underline!important;
+  text-decoration-color:#352D40!important;
+  text-decoration-thickness:2px!important;
+  text-underline-offset:7px!important;
+}
+.site-header .navlinks a:not([aria-current="page"]):is(:hover,:focus-visible),
+.home .site-header .navlinks a:not([aria-current="page"]):is(:hover,:focus-visible),
+body:not(.home) .site-header .navlinks a:not([aria-current="page"]):is(:hover,:focus-visible) {
+  color:#352D40!important;
+  opacity:1!important;
+  text-shadow:none!important;
+  text-decoration:underline!important;
+  text-decoration-color:#352D40!important;
+  text-decoration-thickness:2px!important;
+  text-underline-offset:7px!important;
+}
+.site-header .navlinks a[aria-current="page"]:is(:hover,:focus-visible),
+.home .site-header .navlinks a[aria-current="page"]:is(:hover,:focus-visible),
+body:not(.home) .site-header .navlinks a[aria-current="page"]:is(:hover,:focus-visible) {
+  color:#352D40!important;
+  opacity:1!important;
+  text-shadow:none!important;
+  text-decoration:underline!important;
+  text-decoration-color:#352D40!important;
+  text-decoration-thickness:4px!important;
+  text-underline-offset:8px!important;
+}
+.site-header .navlinks a:focus-visible {
+  outline:3px solid var(--ui-focus)!important;
+  outline-offset:4px!important;
+}
+
+
+a.button, .work .feature a.button, .case-v3 a.button {
+  background:var(--ui-link)!important;
+  color:var(--ui-ink)!important;
+  border:0!important;
+  box-shadow:none!important;
+  transform:none!important;
+  transition:background-color .2s ease!important;
+}
+a.button:is(:hover,:focus-visible),
+.work .feature a.button:is(:hover,:focus-visible),
+.case-v3 a.button:is(:hover,:focus-visible) {
+  background:var(--ui-link-hover)!important;
+  color:var(--ui-ink)!important;
+  border:0!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+a.button .button-label, a.button:is(:hover,:focus-visible) .button-label {
+  transform:none!important;
+}
+a.button .arrow {
+  color:inherit!important;
+  transform:none!important;
+  transition:transform .22s ease!important;
+}
+a.button:is(:hover,:focus-visible) .arrow {
+  color:inherit!important;
+  transform:translateX(6px)!important;
+}
+a.button:focus-visible {outline:3px solid var(--ui-focus)!important;outline-offset:4px!important;}
+
+
+.home .hero-scroll,
+.next-project-painted .next-hero-arrow {
+  box-sizing:border-box;
+  width:52px;
+  height:52px;
+  display:grid;
+  place-items:center;
+  padding:9px;
+  border:1px solid var(--ui-circle-border)!important;
+  border-radius:50%;
+  background:var(--ui-circle-bg)!important;
+  -webkit-backdrop-filter:blur(3px);
+  backdrop-filter:blur(3px);
+  color:var(--ui-white)!important;
+  box-shadow:none;
+  transform:none!important;
+  transition:border-color .2s ease, background-color .2s ease!important;
+}
+
+.home .hero-scroll:is(:hover,:focus-visible),
+.next-project-painted .next-hero-link:is(:hover,:focus-visible) .next-hero-arrow {
+  border-color:var(--ui-circle-invert-bg)!important;
+  background:var(--ui-circle-invert-bg)!important;
+  color:var(--ui-circle-invert-ink)!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+.home .hero-scroll svg,
+.next-project-painted .next-hero-arrow svg {
+  color:var(--ui-white)!important;
+  transform:none!important;
+  transition:none!important;
+}
+.home .hero-scroll:is(:hover,:focus-visible) svg,
+.next-project-painted .next-hero-link:is(:hover,:focus-visible) .next-hero-arrow svg {
+  color:var(--ui-circle-invert-ink)!important;
+  transform:none!important;
+}
+
+body .next-project-painted .next-hero-link,
+body .next-project-painted .next-hero-link:is(:hover,:focus-visible),
+.next-project-painted .next-hero-title,
+.next-project-painted .next-hero-link:is(:hover,:focus-visible) .next-hero-title,
+.next-project-painted .next-hero-kicker {
+  color:var(--ui-white)!important;
+}
+.next-project-painted .next-hero-link:is(:hover,:focus-visible) .next-project-panel {
+  border-color:var(--ui-circle-border-hover)!important;
+}
+.home .hero-scroll:focus-visible,
+.next-project-painted .next-hero-link:focus-visible .next-hero-arrow {
+  outline:3px solid var(--ui-focus)!important;
+  outline-offset:5px!important;
+}
+.next-project-painted .next-hero-link:focus-visible {
+  outline:none!important;
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .site-header .navlinks a,
+  a.button, a.button .arrow,
+  .home .hero-scroll, .home .hero-scroll svg,
+  .next-project-painted .next-hero-arrow,
+  .next-project-painted .next-hero-arrow svg,
+  .next-project-painted .next-project-panel {
+    transition:none!important;
+  }
+  a.button:is(:hover,:focus-visible) .arrow {transform:none!important;}
+}
