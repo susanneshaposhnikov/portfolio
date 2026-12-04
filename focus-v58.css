@@ -1,8 +1,8 @@
 /* Shared keyboard focus treatment. Loaded after the page-specific styles. */
 body :is(a[href], button, summary):focus-visible:not(.next-hero-link),
 body .skip:focus,
-body .site-header .navlinks a[href]:is(:focus-visible):is(:hover, :focus-visible, [aria-current="page"]),
-body.home .site-header .navlinks a[href]:focus-visible[aria-current="page"],
+body .site-header .navlinks a[href]:is(:focus-visible):is(:hover, :focus-visible, [aria-current]),
+body.home .site-header .navlinks a[href]:focus-visible[aria-current],
 body .work .feature .feature-info-v5 a.button[href]:focus-visible,
 body .sv-intro .sv-intro-action a.sv-site-link[href]:focus-visible,
 body .back.back-projects[href]:focus-visible,

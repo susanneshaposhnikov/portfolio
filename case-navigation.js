@@ -6,6 +6,7 @@
   const links = [...desktop.querySelectorAll('a')];
   const allLinks = [...links, ...mobile.querySelectorAll('a')];
   const targets = links.map(a => document.getElementById(a.hash.slice(1))).filter(Boolean);
+  if (!targets.length) return;
   const end = document.querySelector('.next-project');
   const wide = matchMedia('(min-width: 1640px)');
   document.body.classList.add('case-toc-enhanced');
