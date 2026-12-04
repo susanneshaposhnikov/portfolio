@@ -1022,7 +1022,7 @@ body.home .hero-panel {width:min(650px,100%) !important;}
 body.home .hero-panel .hero-name-heading {max-width:none;font-size:clamp(32px,4.4vw,48px);font-weight:300;line-height:1.16;letter-spacing:-.025em;margin:0;color:#352D40;overflow-wrap:normal;}
 body.home .hero-panel .hero-summary {font-size:18px;line-height:1.55;font-weight:400;color:#352D40;margin:16px 0 0;max-width:52ch;}
 body.home .hero-panel .hero-experience-phrase {white-space:nowrap;}
-body.home .hero-panel .hero-experience {font-size:20px;font-weight:700;color:#714E95;}
+body.home .hero-panel .hero-experience {font-size:18px;font-weight:400;color:#714E95;}
 .portfolio-end {background:#FFFFFF url('assets/bg1.webp') center/cover no-repeat;}
 body .portfolio-end > .next-project.next-project-painted {background:transparent!important;}
 .portfolio-contact {padding:16px clamp(18px,3.5vw,64px) 24px;color:#352D40;}
@@ -1035,3 +1035,12 @@ body .sv-facts h3.sv-kicker {font-size:.73rem;line-height:1.5;letter-spacing:.14
 
 /* Home credentials share a single italic accent. */
 body.home .hero-panel .hero-credentials {color:#714E95;font-style:italic;font-weight:500;}
+
+/* V64: registration example and design-system figures. */
+body.lrf-case .registration-example img {max-width:1060px;margin-inline:auto;}
+body.lrf-case .registration-changes-heading {font-size:18px;font-weight:500;line-height:1.5;margin:0 0 12px;color:#352D40;}
+body.lrf-case .registration-changes {list-style:disc;padding-inline-start:1.4em;margin:0 0 24px;max-width:690px;color:#352D40;font-size:16px;line-height:1.6;}
+body.lrf-case .registration-changes li + li {margin-top:8px;}
+body.lrf-case .design-system-pair {display:grid;grid-template-columns:minmax(0,160px) minmax(0,1fr);align-items:center;gap:24px;max-width:1060px;margin-inline:auto;}
+body.lrf-case .design-system-pair img {width:100%;height:auto;max-height:none;object-fit:contain;display:block;}
+@media (max-width:720px) {body.lrf-case .design-system-pair {grid-template-columns:minmax(0,1fr);gap:24px;}body.lrf-case .design-system-pair img:first-child {max-width:160px;margin-inline:auto;}}
