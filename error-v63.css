@@ -1,0 +1,29 @@
+/* Custom 404: reuse the portfolio's typography, painted background and focus style. */
+body.error-page {
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+  background:#FFFFFF url("assets/bg1.webp") center/cover no-repeat !important;
+}
+body.error-page .error-main {
+  flex:1 0 auto;
+  display:grid;
+  place-items:center;
+  padding:96px clamp(17px,5vw,80px) 36px;
+  min-width:0;
+}
+body.error-page .error-panel {
+  width:min(650px,100%);
+  padding:clamp(24px,4vw,48px);
+  background:rgba(233,221,245,.5);
+  text-align:center;
+  border-radius:12px;
+}
+body.error-page .error-panel h1 {margin:0;color:#352D40;letter-spacing:-.025em;font-weight:300;}
+body.error-page .error-code {display:block;font-size:clamp(48px,7vw,72px);line-height:1.05;color:#714E95;margin-bottom:16px;}
+body.error-page .error-heading {display:block;font-size:clamp(25px,3.2vw,36px);line-height:1.25;}
+body.error-page .error-panel p {font-size:18px;line-height:1.55;color:#352D40;margin:20px auto 28px;max-width:45ch;}
+body.error-page .error-panel .error-button {font-size:16px;min-height:50px;max-width:100%;}
+body.error-page .portfolio-contact {flex:0 0 auto;}
+@media (max-width:350px) {body.error-page .error-panel {padding-inline:16px;}}

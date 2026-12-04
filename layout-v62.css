@@ -1022,7 +1022,7 @@ body.home .hero-panel {width:min(650px,100%) !important;}
 body.home .hero-panel .hero-name-heading {max-width:none;font-size:clamp(32px,4.4vw,48px);font-weight:300;line-height:1.16;letter-spacing:-.025em;margin:0;color:#352D40;overflow-wrap:normal;}
 body.home .hero-panel .hero-summary {font-size:18px;line-height:1.55;font-weight:400;color:#352D40;margin:16px 0 0;max-width:52ch;}
 body.home .hero-panel .hero-experience-phrase {white-space:nowrap;}
-body.home .hero-panel .hero-experience {font-size:20px;font-weight:700;color:#8056AA;}
+body.home .hero-panel .hero-experience {font-size:20px;font-weight:700;color:#714E95;}
 .portfolio-end {background:#FFFFFF url('assets/bg1.webp') center/cover no-repeat;}
 body .portfolio-end > .next-project.next-project-painted {background:transparent!important;}
 .portfolio-contact {padding:16px clamp(18px,3.5vw,64px) 24px;color:#352D40;}
@@ -1032,3 +1032,6 @@ body.home > .portfolio-contact {border-top:1px solid #E9DDF5;}
 .portfolio-contact a[href]:hover {text-decoration:underline;text-underline-offset:4px;}
 body .sv-facts h3.sv-kicker {font-size:.73rem;line-height:1.5;letter-spacing:.14em;}
 @media (max-width:700px) {body.home .hero-panel .hero-name-heading {font-size:clamp(30px,7vw,38px);}body.home .hero-panel .hero-summary {font-size:18px;} .portfolio-contact .contact-links {justify-content:flex-end;gap:4px 20px;} }
+
+/* Home credentials share a single italic accent. */
+body.home .hero-panel .hero-credentials {color:#714E95;font-style:italic;font-weight:500;}
